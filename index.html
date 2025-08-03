@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wireless Bluetooth Headphones</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background-color: #f2f2f2;
+    }
+    .product-container {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      max-width: 700px;
+      margin: auto;
+    }
+    .product-container img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    h1 {
+      text-align: center;
+    }
+    .media {
+      margin-top: 20px;
+      text-align: center;
+    }
+    form {
+      margin-top: 20px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    input[type="submit"], input[type="reset"] {
+      width: 48%;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    fieldset {
+      border: 2px solid #ccc;
+      padding: 10px;
+      margin-bottom: 20px;
+    }
+    legend {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<div class="product-container">
+  <h1>Wireless Bluetooth Headphones</h1>
+  <img src="d:\Users\Hp\Downloads\bluetooth.jpeg" alt="Wireless Bluetooth Headphones">
+
+  <div class="media">
+    <h3>Product Demo Video:</h3>
+    <video controls width="100%">
+      <source src="d:\Users\Hp\Downloads\AdobeStock_303711024_Video_HD_Preview.mov"
+      Your browser does not support the video tag.
+    </video>
+
+    <h3>Audio Quality Sample:</h3>
+    <audio controls>
+      <source src="music.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <form action="/purchase.php" method="get">
+    <fieldset>
+      <legend>Customer Details</legend>
+      <label for="fname">First Name:</label>
+      <input type="text" id="fname" name="fname" required>
+
+      <label for="lname">Last Name:</label>
+      <input type="text" id="lname" name="lname" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+    </fieldset>
+
+    <fieldset>
+      <legend>Product Options</legend>
+      <label for="color">Choose Color:</label>
+      <select id="color" name="color">
+        <option value="black">Black</option>
+        <option value="white">White</option>
+        <option value="blue">Blue</option>
+      </select>
+
+      <label>Extras:</label><br>
+      <input type="checkbox" id="warranty" name="extras" value="warranty"> Extended Warranty<br>
+      <input type="checkbox" id="case" name="extras" value="case"> Carrying Case<br>
+
+      <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" name="quantity" min="1" max="10" value="1">
+    </fieldset>
+
+    <label for="comments">Additional Instructions:</label>
+    <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+
+    <input type="submit" value="Place Order">
+    <input type="reset" value="Reset Form">
+  </form>
+
+  <div class="media">
+    <h3>3D Product Viewer (Embed):</h3>
+    <embed src="product-viewer.swf" width="400" height="300">
+  </div>
+</div>
+
+</body>
+</html>
